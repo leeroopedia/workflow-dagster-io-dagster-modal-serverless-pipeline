@@ -1,0 +1,33 @@
+# Core orchestration
+dagster>=1.9.0
+dagster-webserver>=1.9.0
+
+# Cloud integrations
+dagster-aws>=0.25.0
+dagster-modal>=0.0.2
+dagster-openai>=0.25.0
+
+# Modal serverless compute
+modal>=0.67.0
+dagster-pipes>=1.9.0
+
+# RSS feed parsing
+feedparser>=6.0.0
+
+# Audio processing (used in Modal environment)
+# openai-whisper  # Installed in Modal image, not locally needed
+ffmpeg-python>=0.2.0
+
+# OpenAI client
+openai>=1.0.0
+tiktoken>=0.5.0
+
+# Email notifications
+yagmail>=0.15.0
+
+# AWS S3 client (for R2 compatibility)
+boto3>=1.26.0
+botocore>=1.29.0
+
+# Testing
+pytest>=7.0.0

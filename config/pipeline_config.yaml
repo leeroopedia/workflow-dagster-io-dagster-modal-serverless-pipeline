@@ -1,0 +1,41 @@
+# Pipeline Configuration
+# =====================
+# Configure feeds, polling intervals, and processing parameters.
+
+# RSS feeds to monitor for new podcast episodes
+feeds:
+  - name: "practical_ai"
+    url: "https://changelog.com/practicalai/feed"
+    max_backfill_size: 1
+
+  - name: "comedy_bang_bang"
+    url: "https://feeds.simplecast.com/byb4nhvN"
+    max_backfill_size: 1
+
+  - name: "talk_tuah"
+    url: "https://feeds.simplecast.com/lHFdU_33"
+    max_backfill_size: 1
+
+# Sensor polling interval in seconds (default: 10 minutes)
+polling_interval_seconds: 600
+
+# Cloudflare R2 bucket name for staging audio and transcription files
+r2_bucket_name: "dagster-modal-demo"
+
+# Whisper model configuration
+whisper:
+  model_name: "base.en"
+  model_params: "74M"
+
+# Summarization configuration
+summarization:
+  model: "gpt-4-turbo"
+  temperature: 0
+  detail: 0
+  minimum_chunk_size: 500
+
+# Modal compute configuration
+modal:
+  cpu: 2
+  segment_timeout: 400
+  episode_timeout: 900
